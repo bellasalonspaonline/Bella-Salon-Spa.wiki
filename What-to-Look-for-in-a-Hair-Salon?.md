@@ -16,7 +16,7 @@ Honestly, a hair salon is not merely a place where you get a haircut, styled, or
 
 Well, a hair salon is more than a location; this destination can elevate your overall look. This perfect salon is the sanctuary – a place where you feel at ease. Overall, this is a place where your desires are understood and transformed into reality. 
 
-_**[Call Now](tel:7758859779)**_ to discover a style that truly reflects your personality and confidence.
+Call Now to discover a style that truly reflects your personality and confidence.
 
 **Why is it Important to Choose a Skilled Stylist?**
 
@@ -32,7 +32,7 @@ You should also consider the services you need. If you need a simple haircut or 
 
 **Expertise and Stylists**
 
-A skilled and experienced stylist is paramount. _**[Contact](mailto:Bellasalonspa1910@gmail.com)**_ today to book your appointment with our expert stylists. Also, a well-trained professional stays updated with the latest trends and techniques. In addition, they undergo regular training to stay ahead of the trends.
+A skilled and experienced stylist is paramount. Contact today to book your appointment with our expert stylists. Also, a well-trained professional stays updated with the latest trends and techniques. In addition, they undergo regular training to stay ahead of the trends.
 
 **Ambiance**
 
