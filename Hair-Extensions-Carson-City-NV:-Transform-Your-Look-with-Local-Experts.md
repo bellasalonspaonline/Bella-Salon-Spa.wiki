@@ -54,7 +54,7 @@ If you have never worn extensions, the process can feel mysterious. Here is what
 
 A smart stylist will also share the dos and don’ts for keeping extensions looking flawless—like using silk pillowcases to reduce matting or choosing sulfate-free shampoos to extend the life of human hair extensions.
 
-_**[Call Now](tel:7758859779)**_ if you are ready to explore your options and plan your extension appointment.
+Call Now if you are ready to explore your options and plan your extension appointment.
 
 **Trends and Insights: What’s Hot in Carson City Right Now?**
 
